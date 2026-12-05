@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "24740044570",
+    "project_id": "santapku",
+    "storage_bucket": "santapku.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:24740044570:android:eab0273fbccbf8678d96a3",
+        "android_client_info": {
+          "package_name": "com.example.santapku_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcqtwbaLJCJ9jP-FMjcAvJDOVUh77XHfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
