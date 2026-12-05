@@ -163,7 +163,7 @@ Warna dan tipografi mengikuti sistem desain pada dokumen perancangan (warna utam
 
 ```bash
 # 1. Clone repositori
-git clone <url-repositori-mobile>.git
+git clone https://github.com/frizennwave/santapku_mobile.git
 cd santapku_app
 
 # 2. Unduh dependency
